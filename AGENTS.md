@@ -11,7 +11,8 @@ In the browser, it fetches those files to show the on-page diff, the source diff
 
 ## Commands
 
-Tool versions are pinned in `mise.toml`, and bun manages dependencies and runs the scripts.
+`mise.toml` lists the tools, and bun manages dependencies and runs the scripts.
+bun is set to `latest` on purpose, so that security updates are applied; do not pin it.
 Do not use npm or pnpm; only `bun.lock` is kept.
 
 ```sh
