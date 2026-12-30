@@ -58,6 +58,16 @@ test.describe('recent changes page', () => {
     await expect(commit.locator('.d2h-file-side-diff')).toHaveCount(2);
   });
 
+  test('has no button to copy its Markdown version, which is left out', async ({ page }) => {
+    const copy = page.getByRole('button', { name: 'Markdown をコピー' });
+    await page.goto('/guide/install');
+    await expect(copy).toBeVisible();
+
+    await page.goto('/changes');
+    await expect(page.locator('.rp-git-diff-log')).toBeVisible();
+    await expect(copy).toBeHidden();
+  });
+
   test.describe('in the dark theme', () => {
     test.use({ colorScheme: 'dark' });
 

@@ -45,7 +45,8 @@ bun run docs:dev
 
 ## Development
 
-Tool versions are pinned in `mise.toml`, and bun runs the scripts.
+`mise.toml` lists the tools, and bun runs the scripts.
+bun follows its latest release, so that security updates are applied.
 
 ```sh
 mise install

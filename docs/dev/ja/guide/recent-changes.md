@@ -64,9 +64,10 @@ PNG や SVG などの画像の変更は、差分を付けずに「変更した�
 
 ## llms.txt
 
-`llms: true` を設定すると、Rspress は `llms.txt` と `llms-full.txt`、各ページの Markdown 版を書き出す。
+`llms` が有効なとき、Rspress は `llms.txt` と `llms-full.txt`、各ページの Markdown 版を書き出す。
+Rspress 2.1 以降では既定で有効であり、それより前の版では `llms: true` の設定が要る。
 最近の変更のページはブラウザーで内容を描画するため、その Markdown 版にはコミットが 1 つも載らない。
-そこで、このプラグインは既定で最近の変更のページをこれらのファイルから除く。
+そこで、このプラグインは既定で最近の変更のページをこれらのファイルから除き、このページでは Markdown 版をコピーするボタンも隠す。
 
 これらのファイルに載せるには、[`changesInLlms`](./options) を `true` にする。
 このとき Markdown 版には、各コミットの日時、要約行、変更したページを並べる。

@@ -80,6 +80,11 @@
   color: var(--rp-c-text-2);
 }
 
+/* The buttons Rspress shows for the Markdown version of a page. */
+.rp-llms-container:has(+ .rp-git-diff-no-markdown) {
+  display: none;
+}
+
 .rp-git-diff-log > .rp-git-diff-toggle {
   margin-bottom: 16px;
 }

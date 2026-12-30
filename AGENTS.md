@@ -11,7 +11,8 @@ In the browser, it fetches those files to show the on-page diff, the source diff
 
 ## Commands
 
-Tool versions are pinned in `mise.toml`, and bun manages dependencies and runs the scripts.
+`mise.toml` lists the tools, and bun manages dependencies and runs the scripts.
+bun is set to `latest` on purpose, so that security updates are applied; do not pin it.
 Do not use npm or pnpm; only `bun.lock` is kept.
 
 ```sh
@@ -42,7 +43,7 @@ Rspress calls the hooks in this order: `config`, `addPages`, `routeGenerated`, `
 2. `routeGenerated` records the route of every page file under the docs root.
 3. `beforeBuild` calls `collect.ts`, which reads the history and writes the data. `data.ts` builds the data with pure functions and does not touch git.
 4. While Markdown compiles, the remark and rehype plugins in `sourceLines.ts` add the source lines and the page route to rendered elements.
-5. With `llms`, the Rsbuild plugin in `llms.ts` rewrites what Rspress wrote for the recent changes pages (their Markdown, `llms.txt` and `llms-full.txt`) after Rspress has written them.
+5. With `llms` (on by default since Rspress 2.1), the Rsbuild plugin in `llms.ts` rewrites what Rspress wrote for the recent changes pages (their Markdown, `llms.txt` and `llms-full.txt`) after Rspress has written them.
 
 ### Browser entry points
 
