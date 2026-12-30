@@ -156,6 +156,8 @@ function changesPageContent(scope: Scope, options: ResolvedOptions): string {
     '',
     `# ${title}`,
     '',
+    // Without a Markdown version, the button of Rspress would copy the 404 page.
+    ...(options.changesInLlms ? [] : ['<div className="rp-git-diff-no-markdown" />', '']),
     `<GitDiffLog scope=${JSON.stringify(scopeKey(scope))} maxDiffLines={${options.maxDiffLines}} />`,
     '',
   ].join('\n');

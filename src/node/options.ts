@@ -19,7 +19,7 @@ export interface GitDiffPluginOptions {
   changesTitle?: Record<string, string>;
   /**
    * Whether the recent changes pages are listed in `llms.txt` and `llms-full.txt`
-   * when the site sets `llms`. When they are, their Markdown lists the commits.
+   * when the site has `llms` on. When they are, their Markdown lists the commits.
    */
   changesInLlms?: boolean;
   /** Number of commits on the recent changes page. */

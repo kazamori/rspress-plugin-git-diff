@@ -19,7 +19,7 @@ export function routeMdFile(routePath: string): string {
 }
 
 /**
- * Rewrites what Rspress writes for `llms: true`. The recent changes pages are
+ * Rewrites what Rspress writes with `llms`. The recent changes pages are
  * rendered in the browser, so their Markdown has no content: each page is left
  * out of `llms.txt`, `llms-full.txt` and its own Markdown file, or its content is
  * replaced with the Markdown that `pages` gives.

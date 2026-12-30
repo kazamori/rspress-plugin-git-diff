@@ -62,9 +62,10 @@ Neither does the history from before pages moved to their current paths, when gi
 
 ## llms.txt
 
-With `llms: true`, Rspress writes `llms.txt`, `llms-full.txt` and a Markdown version of every page.
+With `llms` on, Rspress writes `llms.txt`, `llms-full.txt` and a Markdown version of every page.
+It is on by default since Rspress 2.1; earlier versions need `llms: true`.
 The recent changes page is rendered in the browser, so its Markdown version would contain no commits.
-For this reason, the plugin leaves the recent changes pages out of these files by default.
+For this reason, the plugin leaves the recent changes pages out of these files by default, and hides the button that copies the Markdown version on them.
 
 Set [`changesInLlms`](./options) to `true` to list them.
 Their Markdown versions then list the commits with the date, the subject and the changed pages, without the diffs.
