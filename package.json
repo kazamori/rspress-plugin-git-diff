@@ -1,6 +1,6 @@
 {
   "name": "@kazamori/rspress-plugin-git-diff",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Rspress plugin that shows git history and diffs of pages",
   "type": "module",
   "license": "MIT",
